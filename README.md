@@ -41,7 +41,7 @@ npm run dev
 
 ## 👥 Contributors
 
-- [Tanishq Pratap](https://github.com/Tanishqontop) – Original author
-- [Rabindra Mohan Sahoo](https://github.com/Rabindra04) – Contributor
+- [Tanishq Pratap](https://github.com/Tanishqontop) 
+- [Rabindra Mohan Sahoo](https://github.com/Rabindra04) 
 
 Original repository: https://github.com/Tanishqontop/creatorhub
