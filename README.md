@@ -36,3 +36,12 @@ npm install
 
 # Start development server
 npm run dev
+
+```
+
+## 👥 Contributors
+
+- [Tanishq Pratap](https://github.com/Tanishqontop) – Original author
+- [Rabindra Mohan Sahoo](https://github.com/Rabindra04) – Contributor
+
+Original repository: https://github.com/Tanishqontop/creatorhub
